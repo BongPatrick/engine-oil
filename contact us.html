@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ENGINE OIL SARL</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+   <link rel="icon" href="asset/favicon.png">
+</head>
+<body>
+
+  <header class="sticky">
+    <img src="asset/logo.png" alt="INGINE OIL SARL Logo" class="logo" />
+    <h1 class="company-name">ENGINE OIL SARL</h1>
+    <button class="menu-toggle" aria-label="Open Menu">&#9776;</button>
+    <nav id="main-nav">
+      <ul>
+        <li><a href="indext.html" >HOME</a></li>
+        <li><a href="product.html">PRODUCT</a></li>
+        <li><a href="about us.html">ABOUT US</a></li>
+        <li><a href="contact us.html"class="active">CONTACT US</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section>
+   <div class="contact-container" style="padding-top: 120px;">
+        <div class="contact-information">
+            <h2>Hello Darling!</h2>
+            <p>Give us a call or send a note. We will be <br>happy to answer your question<br> and clarify you.</p>
+             <h3>Contact Us</h3>
+            <p><i class="fa-solid fa-envelope"></i>
+        <a href="mailto: infoayahooegineoilsarl.com">egineoilsarlinfoayahoo.com</a>
+        </p>
+        <p>
+       <i class="fa-solid fa-phone-volume"></i> 6709194301,6709194302
+       <h3>location</h3>
+       <p>
+        <i class="fa-solid fa-location-dot"></i> Bessengue, Douala
+        </p>
+        <P>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d31838.6422204324!2d9.70057735494542!3d4.055009811013887!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1sbessengue%20Douala%202%C3%A8me!5e0!3m2!1sen!2scm!4v1752748164619!5m2!1sen!2scm" width="70%"height=300vh></iframe></iframe>
+        </div>
+        <div class="contact-form">
+         <h3>Send a Note</h3>
+         
+         
+         <form  action="https://formspree.io/f/meozdgyy" method="POST">
+            <lebel for="name">full name</lebel>
+            <input type="text" id="name" name="name" reqired>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+            <lebel for="question">Question</lebel>
+            <textarea id="question" name="question" rows="5"required></textarea>
+            <button type="submit">Send</button>
+         </form>
+        </div>
+    </div>
+    </section> 
+  <footer>
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>MAIN LINKS</h3>
+        <ul>
+          <li><a href="indext.html" >HOME</a></li>
+          <li><a href="product.html">PRODUCT</a></li>
+          <li><a href="about us.html">ABOUT US</a></li>
+          <li><a href="contact us.html"class="active">CONTACT US</a></li>
+        </ul>
+      </div>
+      <div class="footers-logo" >
+        <img src="asset/logo.png" style="width: 200px; padding-top: 0;" alt="">
+      </div>
+
+      <div class="footer-section">
+        <h3>Contact Us</h3>
+        <p><i class="fa-solid fa-phone-volume"></i> 6709194301</p>
+        <p><i class="fa-solid fa-phone-volume"></i> 6709194302</p>
+        <p><i class="fa-solid fa-envelope"></i> <a href="infoayahooegineoilsarl.com">egineoilsarlinfoayahoo.com</a></p>
+      </div>
+    </div>
+    <div class="copyright">
+    <p> COPYRIGHT &copy; 2025  COTECH ELECTRONICS, ALL RIGHTS RESEVED .</p>
+  </div>
+  </footer>
+
+  <script>
+    document.querySelector('.menu-toggle').addEventListener('click', function () {
+      document.getElementById('main-nav').classList.toggle('show');
+    });
+  </script>
+</body>
+</html>
